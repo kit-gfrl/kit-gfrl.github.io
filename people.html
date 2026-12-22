@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People | KIT Global Finance Research Lab</title>
+<meta name="claude:search" content="People page of the KIT Global Finance Research Lab. It lists the principal investigator with a card that opens a full profile, in English and Korean.">
+<meta name="description" content="People page of the KIT Global Finance Research Lab. It lists the principal investigator with a card that opens a full profile, in English and Korean.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/latin-600.css">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  // Set language before first paint
+  (function () {
+    var l = null;
+    try { l = localStorage.getItem('lang'); } catch (e) {}
+    if (l !== 'en' && l !== 'ko') l = (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
+    document.documentElement.setAttribute('data-lang', l);
+    document.documentElement.setAttribute('lang', l);
+  })();
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><b>KIT</b> Global Finance Research Lab</a>
+    <nav class="links" aria-label="Menu">
+      <a href="index.html"><span class="en">Home</span><span class="ko">홈</span></a>
+      <a href="people.html" class="on"><span class="en">People</span><span class="ko">구성원</span></a>
+      <a href="research.html"><span class="en">Research</span><span class="ko">연구</span></a>
+      <span class="off" title="Coming soon"><span class="en">For Students</span><span class="ko">학부생</span></span>
+      <a href="members.html"><span class="en">Members</span><span class="ko">멤버 전용</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en">EN</button>
+      <button type="button" data-set="ko">KO</button>
+    </div>
+  </div>
+</header>
+<div class="page-head"><div class="wrap">
+  <h1><span class="en">People</span><span class="ko">구성원</span></h1>
+  <p><span class="en">The people of the lab.</span><span class="ko">연구실을 함께 만들어 가는 사람들</span></p>
+</div></div>
+
+<main class="page">
+  <section>
+    <h2><span class="en">Principal Investigator</span><span class="ko">지도교수</span></h2>
+    <a class="person" href="yongwon-kim.html">
+      <div class="avatar" id="pi-avatar">YK</div>
+      <div>
+        <h3><span class="en">Yongwon Kim</span><span class="ko">김용원</span></h3>
+        <div class="role"><span class="en">Assistant Professor of Finance</span><span class="ko">재무 전공 조교수</span></div>
+        <div class="role"><span class="en">Corporate finance, corporate governance, international finance</span><span class="ko">기업재무, 기업지배구조, 국제재무</span></div>
+      </div>
+      <div class="go"><span class="en">Profile and CV →</span><span class="ko">프로필과 CV →</span></div>
+    </a>
+  </section>
+
+  <!-- 구성원 추가 방법: 아래 주석을 풀고 내용을 채웁니다. 구분은 Students / Collaborators / Alumni 를 씁니다.
+  <section>
+    <h2><span class="en">Students</span><span class="ko">학생</span></h2>
+    <div class="person">
+      <div class="avatar">AB</div>
+      <div>
+        <h3><span class="en">Name</span><span class="ko">이름</span></h3>
+        <div class="role"><span class="en">M.S. student</span><span class="ko">석사과정</span></div>
+        <div class="role"><span class="en">Research topic</span><span class="ko">연구 주제</span></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2><span class="en">Collaborators</span><span class="ko">공동연구자</span></h2>
+  </section>
+  <section>
+    <h2><span class="en">Alumni</span><span class="ko">졸업생</span></h2>
+  </section>
+  -->
+
+  <section>
+    <p class="note"><span class="en">Students and collaborators will be added as the lab grows.</span><span class="ko">학생과 공동연구자는 연구실이 갖춰지는 대로 추가됩니다.</span></p>
+  </section>
+</main>
+<script>
+  // images/profile.jpg 를 올리면 이니셜 대신 사진이 표시됩니다.
+  (function () {
+    var img = new Image();
+    img.onload = function () { var a = document.getElementById('pi-avatar'); a.outerHTML = '<img src="images/profile.jpg" alt="Yongwon Kim">'; };
+    img.src = 'images/profile.jpg';
+  })();
+</script>
+<footer>
+  <span class="en">KIT Global Finance Research Lab · Department of Business Administration, Kumoh National Institute of Technology</span><span class="ko">KIT Global Finance Research Lab · 국립금오공과대학교 경영학과</span>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
